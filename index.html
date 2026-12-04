@@ -4,13 +4,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <style>
-    body { margin: 0; }
+    body {
+      margin: 0;
+      background-color: #ffffff;
+      margin-left: 50px;
+      font-family: "DM Sans", Arial, sans-serif;
+    }
+
     .sr71-hero {
       position: relative;
-      background-color: #0a0d12;
+      background-color: #000000;
       color: #ffffff;
       overflow: hidden;
-      font-family: "DM Sans", sans-serif;
+      font-family: "DM Sans", Arial, sans-serif;
     }
 
     .sr71-hero-bg {
@@ -32,18 +38,26 @@
       inset: 0;
       background: linear-gradient(
         to top,
-        #090b10 0%,
-        rgba(9, 11, 16, 0.6) 50%,
-        rgba(9, 11, 16, 0.35) 100%
+        #000000 0%,
+        rgba(0, 0, 0, 0.6) 50%,
+        rgba(0, 0, 0, 0.35) 100%
       );
     }
 
     .sr71-hero-content {
       position: relative;
-      z-index: 1;
       max-width: 1280px;
       margin: 0 auto;
-      padding: 96px 32px;
+      padding: 48px 32px 96px;
+    }
+
+    .sr71-hero-logo {
+      width: 110px;
+      height: auto;
+      display: block;
+      margin-bottom: 44px;
+      filter: brightness(0.62) contrast(8);
+      mix-blend-mode: screen;
     }
 
     .sr71-hero-meta {
@@ -54,12 +68,12 @@
       font-family: "IBM Plex Mono", monospace;
       font-size: 12px;
       letter-spacing: 0.025em;
-      color: #d6d3d1;
+      color: #cccccc;
     }
 
     .sr71-hero-title {
       margin: 16px 0 0;
-      font-family: "Barlow Condensed", sans-serif;
+      font-family: "Barlow Condensed", Arial, sans-serif;
       font-size: clamp(2.5rem, 6vw, 4.5rem);
       font-weight: 700;
       line-height: 1.02;
@@ -73,12 +87,66 @@
       font-size: clamp(1.125rem, 2vw, 1.5rem);
       font-weight: 400;
       line-height: 1.35;
-      color: #e7e5e4;
+      color: #eeeeee;
       max-width: 680px;
     }
 
+    .toc {
+      border-top: 1px solid #cccccc;
+      padding-top: 20px;
+      max-width: 300px;
+      font-family: "DM Sans", Arial, sans-serif;
+    }
+
+    .toc h3 {
+      margin: 0 0 16px;
+      font-family: "Barlow Condensed", Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: #111111;
+    }
+
+    .toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+    }
+
+    .toc a {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 4px 0;
+      text-decoration: none;
+      font-size: 14px;
+      color: #444444;
+      transition: color 0.15s ease;
+    }
+
+    .toc a.sub {
+      padding-left: 16px;
+      font-size: 13px;
+    }
+
+    .toc a:hover {
+      color: #0000ff;
+      font-weight: 700;
+    }
+
+    .toc .num {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #777777;
+      width: 26px;
+      flex-shrink: 0;
+    }
+
     table {
-      font-family: arial, sans-serif;
+      font-family: "DM Sans", Arial, sans-serif;
       border-collapse: collapse;
       width: 30%;
     }
@@ -112,14 +180,21 @@
   </style>
 </head>
 
-<body style="background-color:#FFFFFF;margin-left:50px;">
+<body>
   <section class="sr71-hero">
     <div class="sr71-hero-bg">
-      <img src="WebBanner2026.jpeg" alt="Lockheed SR-71 Blackbird" />
+      <img src="WebBanner2026.png" alt="Lockheed SR-71 Blackbird" />
       <div class="sr71-hero-scrim" aria-hidden="true"></div>
     </div>
 
     <div class="sr71-hero-content">
+      <!-- Replace src with your saved logo filename (e.g. surrey-logo.jpeg) -->
+      <img
+        src="logo.jpeg"
+        alt="University emblem"
+        class="sr71-hero-logo"
+      />
+
       <div class="sr71-hero-meta">
         <span>ENG0018 Computer Laboratory 2026/27</span>
         <span aria-hidden="true">·</span>
@@ -136,24 +211,20 @@
     </div>
   </section>
 
-  <!table of contents>
-  <table>
-    <tr>
-      <th><h3>Table of Contents</h3></th>
-    </tr>
-    <tr>
-      <td><a href="#Abstract">Abstract</a></td>
-    </tr>
-    <tr>
-      <td><a href="#Introduction">Introduction</a></td>
-    </tr>
-    <tr>
-      <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
-    </tr>
-    <tr>
-      <td><a href="#References">References</a></td>
-    </tr>
-  </table>
+  <nav class="toc" aria-label="Table of contents">
+    <h3>Table of Contents</h3>
+    <ul>
+      <li><a href="#Abstract"><span class="num">00</span>Abstract</a></li>
+      <li><a href="#Introduction"><span class="num">01</span>Introduction</a></li>
+      <li><a href="#Analysis and discussion"><span class="num">02</span>Analysis and discussion</a></li>
+      <li><a class="sub" href="#Analysis and discussion"><span class="num">2.1</span>Hybrid J58 Propulsion</a></li>
+      <li><a class="sub" href="#Analysis and discussion"><span class="num">2.2</span>Titanium &amp; Thermal Expansion</a></li>
+      <li><a class="sub" href="#Analysis and discussion"><span class="num">2.3</span>JP-7 Fuel Thermal System</a></li>
+      <li><a class="sub" href="#Analysis and discussion"><span class="num">2.4</span>High-Speed Comparison</a></li>
+      <li><a class="sub" href="#Analysis and discussion"><span class="num">2.5</span>Engineering Evaluation</a></li>
+      <li><a href="#References"><span class="num">03</span>References</a></li>
+    </ul>
+  </nav>
 
   <hr>
 
@@ -291,9 +362,7 @@ In: Geoscience and Remote Sensing Symposium, 2009 IEEE International, IGARSS 200
 Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margin classifiers.
 In: Proc. 17th Internat. Conf.on Machine Learning. Morgan Kaufman, Stanford, CA, 111-118.
   </pre>
-
   <video src="ENG0018 Presentation.mp4" width="800" height="450" control></video>
-
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
