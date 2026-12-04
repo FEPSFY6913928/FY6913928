@@ -1,185 +1,181 @@
-
 <!DOCTYPE html>
 <html>
-  <style>
-    
-    body { margin: 0; }
-    .sr71-hero {
-    position: relative;
-    background-color: #0a0d12;
-    color: #ffffff;
-    overflow: hidden;
-    font-family: "DM Sans", sans-serif;
-  }
-
-  .sr71-hero-bg {
-    position: absolute;
-    inset: 0;
-  }
-
-  .sr71-hero-bg img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    opacity: 0.85;
-    display: block;
-  }
-
-  .sr71-hero-scrim {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      to top,
-      #090b10 0%,
-      rgba(9, 11, 16, 0.6) 50%,
-      rgba(9, 11, 16, 0.35) 100%
-    );
-  }
-
-  .sr71-hero-content {
-    position: relative;
-    z-index: 1;
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 96px 32px;
-  }
-
-  .sr71-hero-meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 4px 10px;
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 12px;
-    letter-spacing: 0.025em;
-    color: #d6d3d1;
-  }
-
-  .sr71-hero-title {
-    margin: 16px 0 0;
-    font-family: "Barlow Condensed", sans-serif;
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
-    font-weight: 700;
-    line-height: 1.02;
-    letter-spacing: -0.02em;
-    color: #ffffff;
-    max-width: 900px;
-  }
-
-  .sr71-hero-subtitle {
-    margin: 16px 0 0;
-    font-size: clamp(1.125rem, 2vw, 1.5rem);
-    font-weight: 400;
-    line-height: 1.35;
-    color: #e7e5e4;
-    max-width: 680px;
-  }
-</style>
-
-<section class="sr71-hero">
-  <div class="sr71-hero-bg">
-    <img src="WebBanner2026.jpeg" alt="Lockheed SR-71 Blackbird" />
-    <div class="sr71-hero-scrim" aria-hidden="true"></div>
-  </div>
-
-  <div class="sr71-hero-content">
-    <div class="sr71-hero-meta">
-      <span>ENG0018 Computer Laboratory 2026/27</span>
-      <span aria-hidden="true">·</span>
-      <span>Student URN: 6913928</span>
-      <span aria-hidden="true">·</span>
-      <span>Conference Paper</span>
-    </div>
-
-    <h1 class="sr71-hero-title">Engineering the SR-71 Blackbird</h1>
-
-    <p class="sr71-hero-subtitle">
-      The Engineering Innovations Behind Sustained Mach 3.2 Flight
-    </p>
-  </div>
-</section>
-  <!table of contents>
-    <table>
-      <tr>
-        <th><h3>Table of Contents</h3></th>
-      </tr>
-      <tr>
-        <td><a href="#Abstract">Abstract</a></td>
-      </tr>
-      <tr>
-        <td><a href="#Introduction">Introduction</a></td>
-      </tr>
-      <tr>
-        <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
-      </tr>
-      <tr>
-        <td><a href="#References">References</a></td>
-      </tr>
-    </table>
-    
-    <style>
-      table {
-        font-family: arial, sans-serif;
-        border-collapse: collapse;
-        width: 30%;
-      }
-
-      td, th {
-        border: 1px solid #dddddd;
-        text-align: left;
-        padding: 8px;
-      }
-
-      tr:nth-child(even) {
-        background-color: #dddddd;
-      }
-
-      p.ex1 {
-        margin-left: 250px;
-      }
-      .section-text {
-        font-family: monospace;
-        font-size: 13px;
-        white-space: pre-wrap;
-        overflow-wrap: break-word;
-        margin-top: 1em;
-        margin-bottom: 1em;
-        margin-left: 1em;
-        line-height: normal;
-      }
-    </style>
-  </head>
-
+<head>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-
   <style>
+    body { margin: 0; }
+    .sr71-hero {
+      position: relative;
+      background-color: #0a0d12;
+      color: #ffffff;
+      overflow: hidden;
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .sr71-hero-bg {
+      position: absolute;
+      inset: 0;
+    }
+
+    .sr71-hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.85;
+      display: block;
+    }
+
+    .sr71-hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        #090b10 0%,
+        rgba(9, 11, 16, 0.6) 50%,
+        rgba(9, 11, 16, 0.35) 100%
+      );
+    }
+
+    .sr71-hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 32px;
+    }
+
+    .sr71-hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.025em;
+      color: #d6d3d1;
+    }
+
+    .sr71-hero-title {
+      margin: 16px 0 0;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      max-width: 900px;
+    }
+
+    .sr71-hero-subtitle {
+      margin: 16px 0 0;
+      font-size: clamp(1.125rem, 2vw, 1.5rem);
+      font-weight: 400;
+      line-height: 1.35;
+      color: #e7e5e4;
+      max-width: 680px;
+    }
+
+    table {
+      font-family: arial, sans-serif;
+      border-collapse: collapse;
+      width: 30%;
+    }
+
+    td, th {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #dddddd;
+    }
+
+    p.ex1 {
+      margin-left: 250px;
+    }
+
+    .section-text {
+      font-family: monospace;
+      font-size: 13px;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      margin-top: 1em;
+      margin-bottom: 1em;
+      margin-left: 1em;
+      line-height: normal;
+    }
+
     .mySlides {display:none;}
   </style>
-  
-  <body style="background-color:#FFFFFF;margin-left:50px;">
-    <hr>
-    
-    <-- ABSTRACT -->
-    <h3 id="Abstract">Abstract</h3>
+</head>
 
-    <pre class="section-text">In 1976, the Lockheed SR-71 Blackbird established the world speed record for a manned, air-breathing jet aircraft, reaching an extraordinary Mach 3.32 (2,193 mph), a record that remains unbeaten. Sustaining flight at more than three times the speed of sound presented significant engineering challenges, particularly in managing extreme temperatures and maintaining efficient engine performance. This article explores three key engineering innovations that enabled the SR-71 to sustain Mach 3.2 flight: its hybrid propulsion system, titanium airframe and innovative fuel-cooling system. To prevent supersonic shockwaves from disrupting engine airflow, the Pratt & Whitney J58 engines incorporated movable inlet spikes that controlled shockwave positioning and slowed incoming air before it entered the engine. Combined with a sophisticated bypass system, this enabled the engine to operate with both turbojet and ramjet-like characteristics at high speeds. Meanwhile, aerodynamic heating caused the aircraft's external surfaces to reach temperatures exceeding 300°C, making conventional aluminium unsuitable. Lockheed addressed this challenge through extensive use of titanium alloy, alongside specially designed skin panels that accommodated thermal expansion during flight. Additionally, the aircraft's JP-7 fuel served as a heat sink, circulating through heat exchangers to absorb thermal energy from aircraft systems before being combusted in the engines. Finally, comparisons with other high-speed aircraft, including the Soviet MiG-25, the rocket-powered X-15 and the experimental X-43A scramjet, demonstrate the significance of the SR-71's achievement. Its combination of sustained high-speed performance, innovative propulsion and advanced thermal management established it as an exceptional example of aerospace engineering.</pre>
+<body style="background-color:#FFFFFF;margin-left:50px;">
+  <section class="sr71-hero">
+    <div class="sr71-hero-bg">
+      <img src="WebBanner2026.jpeg" alt="Lockheed SR-71 Blackbird" />
+      <div class="sr71-hero-scrim" aria-hidden="true"></div>
+    </div>
 
-    <!-- INTRODUCTION -->
-    <h3 id="Introduction">Introduction</h3>
+    <div class="sr71-hero-content">
+      <div class="sr71-hero-meta">
+        <span>ENG0018 Computer Laboratory 2026/27</span>
+        <span aria-hidden="true">·</span>
+        <span>Student URN: 6913928</span>
+        <span aria-hidden="true">·</span>
+        <span>Conference Paper</span>
+      </div>
 
-    <pre class="section-text" id="Introduction_InText">
+      <h1 class="sr71-hero-title">Engineering the SR-71 Blackbird</h1>
+
+      <p class="sr71-hero-subtitle">
+        The Engineering Innovations Behind Sustained Mach 3.2 Flight
+      </p>
+    </div>
+  </section>
+
+  <!table of contents>
+  <table>
+    <tr>
+      <th><h3>Table of Contents</h3></th>
+    </tr>
+    <tr>
+      <td><a href="#Abstract">Abstract</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Introduction">Introduction</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
+    </tr>
+    <tr>
+      <td><a href="#References">References</a></td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <-- ABSTRACT -->
+  <h3 id="Abstract">Abstract</h3>
+
+  <pre class="section-text">In 1976, the Lockheed SR-71 Blackbird established the world speed record for a manned, air-breathing jet aircraft, reaching an extraordinary Mach 3.32 (2,193 mph), a record that remains unbeaten. Sustaining flight at more than three times the speed of sound presented significant engineering challenges, particularly in managing extreme temperatures and maintaining efficient engine performance. This article explores three key engineering innovations that enabled the SR-71 to sustain Mach 3.2 flight: its hybrid propulsion system, titanium airframe and innovative fuel-cooling system. To prevent supersonic shockwaves from disrupting engine airflow, the Pratt & Whitney J58 engines incorporated movable inlet spikes that controlled shockwave positioning and slowed incoming air before it entered the engine. Combined with a sophisticated bypass system, this enabled the engine to operate with both turbojet and ramjet-like characteristics at high speeds. Meanwhile, aerodynamic heating caused the aircraft's external surfaces to reach temperatures exceeding 300°C, making conventional aluminium unsuitable. Lockheed addressed this challenge through extensive use of titanium alloy, alongside specially designed skin panels that accommodated thermal expansion during flight. Additionally, the aircraft's JP-7 fuel served as a heat sink, circulating through heat exchangers to absorb thermal energy from aircraft systems before being combusted in the engines. Finally, comparisons with other high-speed aircraft, including the Soviet MiG-25, the rocket-powered X-15 and the experimental X-43A scramjet, demonstrate the significance of the SR-71's achievement. Its combination of sustained high-speed performance, innovative propulsion and advanced thermal management established it as an exceptional example of aerospace engineering.</pre>
+
+  <!-- INTRODUCTION -->
+  <h3 id="Introduction">Introduction</h3>
+
+  <pre class="section-text" id="Introduction_InText">
 The Lockheed SR-71 Blackbird is widely recognised as one of the most significant achievements in aerospace engineering. Developed by Lockheed's Skunk Works division during the Cold War, the aircraft was designed to conduct high-altitude reconnaissance missions while operating at speeds that would make interception extremely difficult. Its capabilities were demonstrated on 28 July 1976, when an SR-71 established an absolute speed record of 3,529.56 km/h (2,193.64 mph), approximately Mach 3.3, which remains unbeaten as of 2026 (FAI, 2026). However, achieving these speeds required engineers to overcome several substantial technical challenges associated with aerodynamic heating, propulsion efficiency and structural performance.
 
 At speeds exceeding three times the speed of sound, frictional and aerodynamic compression effects generate considerable heat across an aircraft's external surfaces. The Smithsonian National Air and Space Museum (2016) explains that temperatures could reach approximately 316°C, making conventional aluminium unsuitable as the primary structural material. Furthermore, maintaining stable airflow into the engines at supersonic speeds presented additional difficulties, as uncontrolled shockwaves could disrupt combustion and cause a sudden loss of thrust. Engineers also needed to manage the considerable heat generated throughout the aircraft's propulsion and environmental systems.
 
 This article examines three major engineering solutions that enabled the SR-71 to sustain flight at approximately Mach 3.2: its Pratt & Whitney J58 propulsion system, titanium-based airframe construction and JP-7 fuel thermal-management system. These technologies are evaluated individually and collectively to understand how they addressed the physical limitations of sustained high-speed flight. Finally, comparisons with the Soviet MiG-25, the rocket-powered X-15 and NASA's experimental X-43A demonstrate the significance of the Blackbird's performance and its contribution to the development of high-speed aerospace technology.</pre>
-      
-    <h3 id="Analysis and discussion">Analysis and discussion</h3>
 
-    <p id="Analysis_InText">
-      2.1 Hybrid propulsion system and the Pratt & Whitney J58 engines
+  <h3 id="Analysis and discussion">Analysis and discussion</h3>
+
+  <p id="Analysis_InText">
+    2.1 Hybrid propulsion system and the Pratt & Whitney J58 engines
 
 One of the most significant engineering challenges facing the SR-71 was maintaining efficient propulsion at speeds exceeding Mach 3. Conventional jet engines rely on compressors to increase incoming air pressure before combustion. However, at extremely high flight speeds, the temperature and pressure of incoming air increase considerably, placing substantial demands on conventional engine components. To overcome this problem, the SR-71 was equipped with two Pratt & Whitney J58 afterburning turbojet engines, specifically designed to operate at speeds above Mach 3 and altitudes exceeding 80,000 feet (National Museum of the United States Air Force, n.d.).
 
@@ -222,64 +218,65 @@ Overall, these comparisons demonstrate that different aircraft were designed to 
 The SR-71's success resulted from the integration of several complementary engineering innovations rather than one individual technological breakthrough. Its J58 engines and variable-geometry inlets maintained efficient propulsion, its titanium structure accommodated extreme aerodynamic heating, and its JP-7 fuel contributed to thermal management. Each system addressed a different physical limitation, but their combined operation allowed the aircraft to achieve sustained Mach 3.2 flight.
 
 Consequently, the Blackbird remains an important example of how engineering design can overcome the limitations imposed by aerodynamics, thermodynamics and materials science. Its continued significance is not simply based on its speed record, but on the successful integration of technologies required to maintain that performance during real operational missions.
-    </p>
+  </p>
 
-<h4>Table 1: Key Specifications and Characteristics of the SR-71 Blackbird</h4>
+  <h4>Table 1: Key Specifications and Characteristics of the SR-71 Blackbird</h4>
 
-<table>
-  <tr>
-    <th>Specification</th>
-    <th>Details</th>
-  </tr>
-  <tr>
-    <td>Manufacturer</td>
-    <td>Lockheed Corporation</td>
-  </tr>
-  <tr>
-    <td>Aircraft type</td>
-    <td>Strategic reconnaissance aircraft</td>
-  </tr>
-  <tr>
-    <td>First flight</td>
-    <td>22 December 1964</td>
-  </tr>
-  <tr>
-    <td>Service entry</td>
-    <td>January 1966</td>
-  </tr>
-  <tr>
-    <td>Maximum recorded speed</td>
-    <td>2,193.167 mph (Mach 3.3)</td>
-  </tr>
-  <tr>
-    <td>Engines</td>
-    <td>2 × Pratt & Whitney J58</td>
-  </tr>
-  <tr>
-    <td>Operating altitude</td>
-    <td>Above 85,000 feet</td>
-  </tr>
-  <tr>
-    <td>Construction material</td>
-    <td>Titanium alloys</td>
-  </tr>
-  <tr>
-    <td>Fuel</td>
-    <td>JP-7</td>
-  </tr>
-  <tr>
-    <td>Crew</td>
-    <td>2</td>
-  </tr>
-</table>
+  <table>
+    <tr>
+      <th>Specification</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td>Manufacturer</td>
+      <td>Lockheed Corporation</td>
+    </tr>
+    <tr>
+      <td>Aircraft type</td>
+      <td>Strategic reconnaissance aircraft</td>
+    </tr>
+    <tr>
+      <td>First flight</td>
+      <td>22 December 1964</td>
+    </tr>
+    <tr>
+      <td>Service entry</td>
+      <td>January 1966</td>
+    </tr>
+    <tr>
+      <td>Maximum recorded speed</td>
+      <td>2,193.167 mph (Mach 3.3)</td>
+    </tr>
+    <tr>
+      <td>Engines</td>
+      <td>2 × Pratt & Whitney J58</td>
+    </tr>
+    <tr>
+      <td>Operating altitude</td>
+      <td>Above 85,000 feet</td>
+    </tr>
+    <tr>
+      <td>Construction material</td>
+      <td>Titanium alloys</td>
+    </tr>
+    <tr>
+      <td>Fuel</td>
+      <td>JP-7</td>
+    </tr>
+    <tr>
+      <td>Crew</td>
+      <td>2</td>
+    </tr>
+  </table>
 
-<p>
-  <i>Source: National Museum of the United States Air Force (n.d.);
-  NASA (n.d.); Smithsonian National Air and Space Museum (n.d.).</i>
-</p>
-    <h3 id="References">References</h3>
+  <p>
+    <i>Source: National Museum of the United States Air Force (n.d.);
+    NASA (n.d.); Smithsonian National Air and Space Museum (n.d.).</i>
+  </p>
 
-    <pre>
+  <h3 id="References">References</h3>
+
+  <pre>
 Angluin, D (1988), Queries and concept learning. Machine learning 2, (4), 319-342.
 
 Brinker, K (2003), Incorporating Diversity in Active Learning with Support Vector Machines,
@@ -293,8 +290,91 @@ In: Geoscience and Remote Sensing Symposium, 2009 IEEE International, IGARSS 200
 
 Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margin classifiers.
 In: Proc. 17th Internat. Conf.on Machine Learning. Morgan Kaufman, Stanford, CA, 111-118.
-    </pre>
+  </pre>
 
+  <video src="ENG0018 Presentation.mp4" width="800" height="450" control></video>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- Last commit time display -->
+  <div id="last-updated">Loading last update time...</div>
+  <!-- Verify Button -->
+  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+      Verify Last Modified Time
+  </button>
+  <script>
+      async function getLastUpdatedTime() {
+          const username = 'fepsfy6913928';
+          const repo = 'FY6913928';
+         
+          const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+          try {
+              const response = await fetch(url, {
+                  method: 'GET',
+                  headers: {
+                      'Accept': 'application/vnd.github.v3+json',
+                  }
+              });
+              if (!response.ok) {
+                  throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+              }
+              const commits = await response.json();
+              if (commits && commits.length > 0) {
+                  const lastCommitDate = new Date(commits[0].commit.committer.date);
+                 
+                  // Displaying the time on load
+                  document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+              } else {
+                  document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+              }
+          } catch (error) {
+              console.error('Error fetching the last updated time:', error);
+              document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+          }
+      }
+      // Function to verify the last update time by re-fetching it from the API
+      async function verifyLastUpdatedTime() {
+          document.getElementById('last-updated').innerText = 'Verifying...';
+          await getLastUpdatedTime();
+          alert("Last modified time has been successfully verified from GitHub API.");
+      }
+      // Initial load to display the time on page load
+      window.onload = getLastUpdatedTime;
+  </script>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- Placeholder for total word count -->
+  <p id="totalWordCount"></p>
+  <hr>
+  <script>
+    // Function to calculate and display word count for a specified section
+    function displayWordCount(sectionId, outputId) {
+      // Get the text content from the specified section
+      const text = document.getElementById(sectionId).textContent;
+      // Split text into words based on spaces and filter out any empty strings
+      const wordArray = text.trim().split(/\s+/);
+      // Count the words
+      const wordCount = wordArray.length;
+      // Return the word count for summing purposes
+      return wordCount;
+    }
+    // Function to calculate and display total word count from selected sections
+    function displayTotalWordCount() {
+      // Calculate word count for each section and accumulate the total
+      const IntroductionCount = displayWordCount("Introduction_InText");
+      const AnalysisCount = displayWordCount("Analysis_InText");
+      // Calculate the sum of all selected sections
+      const totalWordCount = IntroductionCount + AnalysisCount;
+      // Display the total word count
+      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    }
+    // Run the function for specific sections and display total count when the page loads
+    window.onload = displayTotalWordCount;
+  </script>
+</body>
     <video src="ENG0018 Presentation.mp4" width="800" height="450" control></video>
       <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
