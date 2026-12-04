@@ -94,16 +94,17 @@
     .toc {
       border-top: 1px solid #cccccc;
       padding-top: 20px;
-      max-width: 300px;
+      max-width: 0 auto;
       font-family: "DM Sans", Arial, sans-serif;
     }
 
     .toc h3 {
       margin: 0 0 16px;
-      font-family: "Barlow Condensed", Arial, sans-serif;
-      font-size: 22px;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 36px;
       font-weight: 600;
-      color: #111111;
+      color: #14171c;
+      line-height: 1.1;
     }
 
     .toc ul {
@@ -122,8 +123,9 @@
       gap: 12px;
       padding: 4px 0;
       text-decoration: none;
-      font-size: 14px;
-      color: #444444;
+      font-size: 15px;
+      font-weight: 700;
+      color: #14171c;
       transition: color 0.15s ease;
     }
 
@@ -177,6 +179,32 @@
     }
 
     .mySlides {display:none;}
+
+    .abstract-box {
+      background-color: #ffffff;
+      border-top: 1px solid #e7e5e4;
+      border-bottom: 1px solid #e7e5e4;
+      margin: 40px 0;
+      padding: 36px 28px;
+      max-width: 720px;
+    }
+
+    .abstract-box h2 {
+      margin: 0;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+      color: #14171c;
+      line-height: 1.1;
+    }
+
+    .abstract-box p {
+      margin: 20px 0 0;
+      font-family: "DM Sans", sans-serif;
+      font-size: 16px;
+      line-height: 1.82;
+      color: #44403c;
+    }
   </style>
 </head>
 
@@ -227,10 +255,32 @@
 
   <hr>
 
-  <-- ABSTRACT -->
-  <h3 id="Abstract">Abstract</h3>
-
-  <pre class="section-text">In 1976, the Lockheed SR-71 Blackbird established the world speed record for a manned, air-breathing jet aircraft, reaching an extraordinary Mach 3.32 (2,193 mph), a record that remains unbeaten. Sustaining flight at more than three times the speed of sound presented significant engineering challenges, particularly in managing extreme temperatures and maintaining efficient engine performance. This article explores three key engineering innovations that enabled the SR-71 to sustain Mach 3.2 flight: its hybrid propulsion system, titanium airframe and innovative fuel-cooling system. To prevent supersonic shockwaves from disrupting engine airflow, the Pratt & Whitney J58 engines incorporated movable inlet spikes that controlled shockwave positioning and slowed incoming air before it entered the engine. Combined with a sophisticated bypass system, this enabled the engine to operate with both turbojet and ramjet-like characteristics at high speeds. Meanwhile, aerodynamic heating caused the aircraft's external surfaces to reach temperatures exceeding 300°C, making conventional aluminium unsuitable. Lockheed addressed this challenge through extensive use of titanium alloy, alongside specially designed skin panels that accommodated thermal expansion during flight. Additionally, the aircraft's JP-7 fuel served as a heat sink, circulating through heat exchangers to absorb thermal energy from aircraft systems before being combusted in the engines. Finally, comparisons with other high-speed aircraft, including the Soviet MiG-25, the rocket-powered X-15 and the experimental X-43A scramjet, demonstrate the significance of the SR-71's achievement. Its combination of sustained high-speed performance, innovative propulsion and advanced thermal management established it as an exceptional example of aerospace engineering.</pre>
+  <article id="Abstract" class="abstract-box">
+    <h2>Abstract</h2>
+    <p>
+      In 1976, the Lockheed SR-71 Blackbird established the world speed record for a manned,
+      air-breathing jet aircraft, reaching an extraordinary Mach 3.32 (2,193 mph), a record that
+      remains unbeaten. Sustaining flight at more than three times the speed of sound presented
+      significant engineering challenges, particularly in managing extreme temperatures and
+      maintaining efficient engine performance. This article explores three key engineering
+      innovations that enabled the SR-71 to sustain Mach 3.2 flight: its hybrid propulsion system,
+      titanium airframe and innovative fuel-cooling system. To prevent supersonic shockwaves from
+      disrupting engine airflow, the Pratt &amp; Whitney J58 engines incorporated movable inlet spikes
+      that controlled shockwave positioning and slowed incoming air before it entered the engine.
+      Combined with a sophisticated bypass system, this enabled the engine to operate with both
+      turbojet and ramjet-like characteristics at high speeds. Meanwhile, aerodynamic heating caused
+      the aircraft's external surfaces to reach temperatures exceeding 300°C, making conventional
+      aluminium unsuitable. Lockheed addressed this challenge through extensive use of titanium alloy,
+      alongside specially designed skin panels that accommodated thermal expansion during flight.
+      Additionally, the aircraft's JP-7 fuel served as a heat sink, circulating through heat
+      exchangers to absorb thermal energy from aircraft systems before being combusted in the engines.
+      Finally, comparisons with other high-speed aircraft, including the Soviet MiG-25, the
+      rocket-powered X-15 and the experimental X-43A scramjet, demonstrate the significance of the
+      SR-71's achievement. Its combination of sustained high-speed performance, innovative propulsion
+      and advanced thermal management established it as an exceptional example of aerospace
+      engineering.
+    </p>
+  </article>
 
   <!-- INTRODUCTION -->
   <h3 id="Introduction">Introduction</h3>
