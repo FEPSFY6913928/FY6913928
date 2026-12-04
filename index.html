@@ -1,14 +1,103 @@
 
 <!DOCTYPE html>
 <html>
-  <head>
-    <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
-    <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
-    <h2>Student URN: 6913928</h2>
-    <hr>
-    <h2 style="font-family:calibri;"><b>Conference paper: Engineering the SR-71 Blackbird: The Engineering Innovations Behind Sustained Mach 3.2 Flight</b></h2>
-    <hr>
-    <!table of contents>
+  <style>
+    .sr71-hero {
+    position: relative;
+    background-color: #0a0d12;
+    color: #ffffff;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  .sr71-hero-bg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .sr71-hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.85;
+    display: block;
+  }
+
+  .sr71-hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      #090b10 0%,
+      rgba(9, 11, 16, 0.6) 50%,
+      rgba(9, 11, 16, 0.35) 100%
+    );
+  }
+
+  .sr71-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 96px 32px;
+  }
+
+  .sr71-hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.025em;
+    color: #d6d3d1;
+  }
+
+  .sr71-hero-title {
+    margin: 16px 0 0;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    max-width: 900px;
+  }
+
+  .sr71-hero-subtitle {
+    margin: 16px 0 0;
+    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    font-weight: 400;
+    line-height: 1.35;
+    color: #e7e5e4;
+    max-width: 680px;
+  }
+</style>
+
+<section class="sr71-hero">
+  <div class="sr71-hero-bg">
+    <img src="WebBanner2026.png" alt="Lockheed SR-71 Blackbird" />
+    <div class="sr71-hero-scrim" aria-hidden="true"></div>
+  </div>
+
+  <div class="sr71-hero-content">
+    <div class="sr71-hero-meta">
+      <span>ENG0018 Computer Laboratory 2026/27</span>
+      <span aria-hidden="true">·</span>
+      <span>Student URN: 6913928</span>
+      <span aria-hidden="true">·</span>
+      <span>Conference Paper</span>
+    </div>
+
+    <h1 class="sr71-hero-title">Engineering the SR-71 Blackbird</h1>
+
+    <p class="sr71-hero-subtitle">
+      The Engineering Innovations Behind Sustained Mach 3.2 Flight
+    </p>
+  </div>
+</section>
+  <!table of contents>
     <table>
       <tr>
         <th><h3>Table of Contents</h3></th>
