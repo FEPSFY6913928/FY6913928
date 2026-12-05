@@ -183,30 +183,74 @@
 
     .mySlides {display:none;}
 
-    .abstract-box {
-      background-color: #ffffff;
-      border-top: 1px solid #e7e5e4;
-      border-bottom: 1px solid #e7e5e4;
-      margin: 40px auto;
+    .paper-section {
+      max-width: 760px;
+      margin: 40px 0;
       padding: 36px 28px;
-      max-width: 720px;
-    }
-
-    .abstract-box h2 {
-      margin: 0;
-      font-family: "Barlow Condensed", sans-serif;
-      font-size: 36px;
-      font-weight: 600;
+      background-color: #ffffff;
+      border-top: 1px solid #d6d3d1;
+      border-bottom: 1px solid #d6d3d1;
+      font-family: "DM Sans", Arial, sans-serif;
       color: #14171c;
-      line-height: 1.1;
     }
 
-    .abstract-box p {
-      margin: 20px 0 0;
-      font-family: "DM Sans", sans-serif;
+    .paper-section h2 {
+      margin: 0;
+      font-family: "Barlow Condensed", Arial, sans-serif;
+      font-size: 38px;
+      font-weight: 600;
+      line-height: 1.1;
+      color: #14171c;
+    }
+
+    .paper-section p {
+      margin: 18px 0 0;
       font-size: 16px;
       line-height: 1.82;
       color: #44403c;
+    }
+
+    .paper-section.dark-section {
+      background-color: #0c0f14;
+      border-top: 1px solid #292524;
+      border-bottom: 1px solid #292524;
+      color: #ffffff;
+    }
+
+    .paper-section.dark-section h2 {
+      color: #ffffff;
+    }
+
+    .paper-section.dark-section p {
+      color: #e7e5e4;
+    }
+
+    .analysis-sub {
+      padding-top: 28px;
+      margin-top: 28px;
+      border-top: 1px solid #e7e5e4;
+    }
+
+    .analysis-sub:first-child {
+      padding-top: 0;
+      margin-top: 24px;
+      border-top: none;
+    }
+
+    .analysis-sub h3 {
+      margin: 0;
+      font-family: "Barlow Condensed", Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #14171c;
+    }
+
+    .analysis-num {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 20px;
+      color: #1e3a8a;
+      margin-right: 10px;
     }
   </style>
 </head>
@@ -256,7 +300,7 @@
     </ul>
   </nav>
 
-  <article id="Abstract" class="abstract-box">
+  <article id="Abstract" class="paper-section">
     <h2>Abstract</h2>
     <p>
       In 1976, the Lockheed SR-71 Blackbird established the world speed record for a manned,
@@ -283,63 +327,212 @@
     </p>
   </article>
 
-  <!-- INTRODUCTION -->
-  <h3 id="Introduction">Introduction</h3>
+  <article id="Introduction" class="paper-section dark-section">
+    <h2>Introduction</h2>
+    <div id="Introduction_InText">
+      <p>
+        The Lockheed SR-71 Blackbird is widely recognised as one of the most significant achievements
+        in aerospace engineering. Developed by Lockheed's Skunk Works division during the Cold War,
+        the aircraft was designed to conduct high-altitude reconnaissance missions while operating at
+        speeds that would make interception extremely difficult. Its capabilities were demonstrated on
+        28 July 1976, when an SR-71 established an absolute speed record of 3,529.56 km/h (2,193.64
+        mph), approximately Mach 3.3, which remains unbeaten as of 2026 (FAI, 2026). However,
+        achieving these speeds required engineers to overcome several substantial technical challenges
+        associated with aerodynamic heating, propulsion efficiency and structural performance.
+      </p>
+      <p>
+        At speeds exceeding three times the speed of sound, frictional and aerodynamic compression
+        effects generate considerable heat across an aircraft's external surfaces. The Smithsonian
+        National Air and Space Museum (2016) explains that temperatures could reach approximately
+        316°C, making conventional aluminium unsuitable as the primary structural material.
+        Furthermore, maintaining stable airflow into the engines at supersonic speeds presented
+        additional difficulties, as uncontrolled shockwaves could disrupt combustion and cause a
+        sudden loss of thrust. Engineers also needed to manage the considerable heat generated
+        throughout the aircraft's propulsion and environmental systems.
+      </p>
+      <p>
+        This article examines three major engineering solutions that enabled the SR-71 to sustain
+        flight at approximately Mach 3.2: its Pratt &amp; Whitney J58 propulsion system,
+        titanium-based airframe construction and JP-7 fuel thermal-management system. These
+        technologies are evaluated individually and collectively to understand how they addressed the
+        physical limitations of sustained high-speed flight. Finally, comparisons with the Soviet
+        MiG-25, the rocket-powered X-15 and NASA's experimental X-43A demonstrate the significance of
+        the Blackbird's performance and its contribution to the development of high-speed aerospace
+        technology.
+      </p>
+    </div>
+  </article>
 
-  <pre class="section-text" id="Introduction_InText">
-The Lockheed SR-71 Blackbird is widely recognised as one of the most significant achievements in aerospace engineering. Developed by Lockheed's Skunk Works division during the Cold War, the aircraft was designed to conduct high-altitude reconnaissance missions while operating at speeds that would make interception extremely difficult. Its capabilities were demonstrated on 28 July 1976, when an SR-71 established an absolute speed record of 3,529.56 km/h (2,193.64 mph), approximately Mach 3.3, which remains unbeaten as of 2026 (FAI, 2026). However, achieving these speeds required engineers to overcome several substantial technical challenges associated with aerodynamic heating, propulsion efficiency and structural performance.
+  <article id="Analysis and discussion" class="paper-section">
+    <h2>Analysis and discussion</h2>
+    <div id="Analysis_InText">
+      <section class="analysis-sub">
+        <h3>
+          <span class="analysis-num">2.1</span>Hybrid propulsion system and the Pratt &amp; Whitney J58 engines
+        </h3>
+        <p>
+          One of the most significant engineering challenges facing the SR-71 was maintaining
+          efficient propulsion at speeds exceeding Mach 3. Conventional jet engines rely on
+          compressors to increase incoming air pressure before combustion. However, at extremely high
+          flight speeds, the temperature and pressure of incoming air increase considerably, placing
+          substantial demands on conventional engine components. To overcome this problem, the SR-71
+          was equipped with two Pratt &amp; Whitney J58 afterburning turbojet engines, specifically
+          designed to operate at speeds above Mach 3 and altitudes exceeding 80,000 feet (National
+          Museum of the United States Air Force, n.d.).
+        </p>
+        <p>
+          The J58 propulsion system incorporated variable-geometry air inlets, including movable
+          conical spikes, which controlled the position of shockwaves within the engine intake. As the
+          aircraft accelerated, the spikes moved backwards to regulate incoming airflow and create the
+          pressure conditions required for efficient engine operation. This was particularly important
+          because an uncontrolled shockwave could move outside the inlet, resulting in an engine
+          inlet unstart and a sudden reduction in thrust (Merlin, 2009). Additionally, a sophisticated
+          bypass system allowed some compressed air to travel around the rear compressor stages and
+          turbine before entering the afterburner. This enabled the propulsion system to maintain
+          efficient operation across a wide range of flight speeds. Consequently, the J58 combined
+          conventional turbojet operation with characteristics resembling ramjet propulsion at high
+          Mach numbers (Smithsonian National Air and Space Museum, n.d.).
+        </p>
+        <p>
+          This demonstrates that the SR-71's propulsion performance depended on more than engine power
+          alone. Its air inlets, bypass mechanisms and exhaust system operated as an integrated
+          propulsion system. The combination allowed the aircraft to maintain sustained Mach 3.2
+          cruise while managing the extreme airflow conditions associated with supersonic flight.
+        </p>
+      </section>
 
-At speeds exceeding three times the speed of sound, frictional and aerodynamic compression effects generate considerable heat across an aircraft's external surfaces. The Smithsonian National Air and Space Museum (2016) explains that temperatures could reach approximately 316°C, making conventional aluminium unsuitable as the primary structural material. Furthermore, maintaining stable airflow into the engines at supersonic speeds presented additional difficulties, as uncontrolled shockwaves could disrupt combustion and cause a sudden loss of thrust. Engineers also needed to manage the considerable heat generated throughout the aircraft's propulsion and environmental systems.
+      <section class="analysis-sub">
+        <h3>
+          <span class="analysis-num">2.2</span>Titanium airframe and thermal expansion
+        </h3>
+        <p>
+          Another major engineering challenge was the extreme aerodynamic heating experienced during
+          sustained high-speed flight. At approximately Mach 3, the SR-71's external surfaces could
+          reach temperatures of around 316°C, which would significantly weaken conventional aluminium
+          structures (Smithsonian National Air and Space Museum, 2016). Therefore, engineers required
+          a lightweight material capable of maintaining its structural properties under prolonged
+          exposure to high temperatures.
+        </p>
+        <p>
+          Lockheed addressed this challenge through extensive use of titanium alloys. According to
+          Merlin (2009), approximately 93% of the Blackbird's structural weight consisted of titanium
+          alloys. Titanium was particularly suitable because it offered a favourable combination of
+          strength, relatively low density and high-temperature resistance. However, using titanium
+          introduced additional manufacturing difficulties, including machining, fastening and
+          preventing contamination during production.
+        </p>
+        <p>
+          Thermal expansion also required careful consideration. As the aircraft accelerated, its
+          external structure expanded because of increasing temperatures. Rather than preventing this
+          movement, engineers designed the structure to accommodate it. Sliding fasteners allowed skin
+          panels to expand and contract relative to the supporting structure, while corrugated panel
+          construction helped maintain structural stiffness under thermal loading (Merlin, 2009).
+        </p>
+        <p>
+          An interesting consequence of this design was that the aircraft could experience fuel
+          leakage while stationary or during refuelling because its fuel tanks were not fully sealed
+          until the structure expanded at operating temperatures. Although this may initially appear
+          to be a design weakness, it demonstrates the difficulty of maintaining structural integrity
+          when operating across such a substantial temperature range. Therefore, titanium construction
+          was not simply a material selection decision; it required an integrated approach to
+          structural design, manufacturing and thermal expansion.
+        </p>
+      </section>
 
-This article examines three major engineering solutions that enabled the SR-71 to sustain flight at approximately Mach 3.2: its Pratt & Whitney J58 propulsion system, titanium-based airframe construction and JP-7 fuel thermal-management system. These technologies are evaluated individually and collectively to understand how they addressed the physical limitations of sustained high-speed flight. Finally, comparisons with the Soviet MiG-25, the rocket-powered X-15 and NASA's experimental X-43A demonstrate the significance of the Blackbird's performance and its contribution to the development of high-speed aerospace technology.</pre>
+      <section class="analysis-sub">
+        <h3>
+          <span class="analysis-num">2.3</span>JP-7 fuel and thermal management
+        </h3>
+        <p>
+          In addition to managing aerodynamic heating across the external structure, engineers needed
+          to control temperatures within the aircraft's systems. Conventional cooling methods were
+          insufficient for an aircraft operating in an environment where external temperatures could
+          become extremely high. To address this challenge, the SR-71 used specially formulated JP-7
+          fuel, which performed two important functions: supplying energy for propulsion and absorbing
+          thermal energy from aircraft systems.
+        </p>
+        <p>
+          Merlin (2009) explains that JP-7 acted as a heat sink within the aircraft's
+          thermal-management system. Before entering the engines, relatively cool fuel was used to
+          absorb heat from hot compressor-bleed air, which could then be used by the aircraft's
+          environmental-control system. This arrangement helped manage the thermal conditions
+          experienced by the aircraft and its onboard systems.
+        </p>
+        <p>
+          The choice of JP-7 was also important because it possessed a high flash point and low
+          volatility, making it suitable for the extreme temperatures encountered during operation.
+          Its resistance to accidental ignition was particularly important when exposed to hot
+          aircraft components. However, its low volatility also meant that a specialised ignition
+          substance, triethylborane (TEB), was required to initiate engine starting and afterburner
+          operation (Merlin, 2009).
+        </p>
+        <p>
+          The fuel-cooling arrangement demonstrates an important engineering principle: individual
+          aircraft systems do not necessarily operate independently. Instead, the propulsion and
+          thermal-management systems were integrated to improve overall performance. By using fuel as
+          both an energy source and a heat sink, engineers reduced the need for separate cooling
+          arrangements and made more effective use of the aircraft's available resources.
+        </p>
+      </section>
 
-  <h3 id="Analysis and discussion">Analysis and discussion</h3>
+      <section class="analysis-sub">
+        <h3>
+          <span class="analysis-num">2.4</span>Comparison with other high-speed aircraft
+        </h3>
+        <p>
+          The SR-71's achievements become more significant when compared with other aircraft designed
+          to operate at exceptionally high speeds. For example, the Soviet MiG-25 Foxbat was developed
+          as a high-speed interceptor and reconnaissance aircraft, achieving a maximum speed of
+          approximately Mach 2.83. Although it demonstrated impressive performance, it did not match
+          the SR-71's sustained Mach 3+ cruise capability (National Museum of the United States Air
+          Force, n.d.).
+        </p>
+        <p>
+          The rocket-powered North American X-15 provides another interesting comparison. NASA (n.d.)
+          records that the X-15 achieved Mach 6.7, considerably exceeding the SR-71's maximum speed.
+          However, the X-15 was a specialised research aircraft launched from a B-52 carrier aircraft.
+          Its rocket engine provided powered flight for approximately 80–120 seconds before the
+          aircraft glided back to its landing site. Therefore, its speed record cannot be directly
+          compared with the SR-71's ability to sustain high-speed, air-breathing flight during
+          operational reconnaissance missions.
+        </p>
+        <p>
+          Similarly, NASA's experimental X-43A achieved Mach 9.6 in 2004 using a scramjet engine.
+          However, the aircraft was unmanned, experimental and designed for short-duration research
+          flights rather than sustained operational flight (NASA, n.d.). This distinction is important
+          because maximum speed alone does not determine an aircraft's overall engineering
+          achievement.
+        </p>
+        <p>
+          Overall, these comparisons demonstrate that different aircraft were designed to overcome
+          different engineering challenges. While the X-15 and X-43A achieved higher maximum speeds,
+          the SR-71 successfully combined sustained high-speed flight, operational capability and
+          advanced thermal management within a piloted, runway-launched reconnaissance aircraft.
+        </p>
+      </section>
 
-  <p id="Analysis_InText">
-    2.1 Hybrid propulsion system and the Pratt & Whitney J58 engines
-
-One of the most significant engineering challenges facing the SR-71 was maintaining efficient propulsion at speeds exceeding Mach 3. Conventional jet engines rely on compressors to increase incoming air pressure before combustion. However, at extremely high flight speeds, the temperature and pressure of incoming air increase considerably, placing substantial demands on conventional engine components. To overcome this problem, the SR-71 was equipped with two Pratt & Whitney J58 afterburning turbojet engines, specifically designed to operate at speeds above Mach 3 and altitudes exceeding 80,000 feet (National Museum of the United States Air Force, n.d.).
-
-The J58 propulsion system incorporated variable-geometry air inlets, including movable conical spikes, which controlled the position of shockwaves within the engine intake. As the aircraft accelerated, the spikes moved backwards to regulate incoming airflow and create the pressure conditions required for efficient engine operation. This was particularly important because an uncontrolled shockwave could move outside the inlet, resulting in an engine inlet unstart and a sudden reduction in thrust (Merlin, 2009). Additionally, a sophisticated bypass system allowed some compressed air to travel around the rear compressor stages and turbine before entering the afterburner. This enabled the propulsion system to maintain efficient operation across a wide range of flight speeds. Consequently, the J58 combined conventional turbojet operation with characteristics resembling ramjet propulsion at high Mach numbers (Smithsonian National Air and Space Museum, n.d.).
-
-This demonstrates that the SR-71's propulsion performance depended on more than engine power alone. Its air inlets, bypass mechanisms and exhaust system operated as an integrated propulsion system. The combination allowed the aircraft to maintain sustained Mach 3.2 cruise while managing the extreme airflow conditions associated with supersonic flight.
-
-2.2 Titanium airframe and thermal expansion
-
-Another major engineering challenge was the extreme aerodynamic heating experienced during sustained high-speed flight. At approximately Mach 3, the SR-71's external surfaces could reach temperatures of around 316°C, which would significantly weaken conventional aluminium structures (Smithsonian National Air and Space Museum, 2016). Therefore, engineers required a lightweight material capable of maintaining its structural properties under prolonged exposure to high temperatures.
-
-Lockheed addressed this challenge through extensive use of titanium alloys. According to Merlin (2009), approximately 93% of the Blackbird's structural weight consisted of titanium alloys. Titanium was particularly suitable because it offered a favourable combination of strength, relatively low density and high-temperature resistance. However, using titanium introduced additional manufacturing difficulties, including machining, fastening and preventing contamination during production.
-
-Thermal expansion also required careful consideration. As the aircraft accelerated, its external structure expanded because of increasing temperatures. Rather than preventing this movement, engineers designed the structure to accommodate it. Sliding fasteners allowed skin panels to expand and contract relative to the supporting structure, while corrugated panel construction helped maintain structural stiffness under thermal loading (Merlin, 2009).
-
-An interesting consequence of this design was that the aircraft could experience fuel leakage while stationary or during refuelling because its fuel tanks were not fully sealed until the structure expanded at operating temperatures. Although this may initially appear to be a design weakness, it demonstrates the difficulty of maintaining structural integrity when operating across such a substantial temperature range. Therefore, titanium construction was not simply a material selection decision; it required an integrated approach to structural design, manufacturing and thermal expansion.
-
-2.3 JP-7 fuel and thermal management
-
-In addition to managing aerodynamic heating across the external structure, engineers needed to control temperatures within the aircraft's systems. Conventional cooling methods were insufficient for an aircraft operating in an environment where external temperatures could become extremely high. To address this challenge, the SR-71 used specially formulated JP-7 fuel, which performed two important functions: supplying energy for propulsion and absorbing thermal energy from aircraft systems.
-
-Merlin (2009) explains that JP-7 acted as a heat sink within the aircraft's thermal-management system. Before entering the engines, relatively cool fuel was used to absorb heat from hot compressor-bleed air, which could then be used by the aircraft's environmental-control system. This arrangement helped manage the thermal conditions experienced by the aircraft and its onboard systems.
-
-The choice of JP-7 was also important because it possessed a high flash point and low volatility, making it suitable for the extreme temperatures encountered during operation. Its resistance to accidental ignition was particularly important when exposed to hot aircraft components. However, its low volatility also meant that a specialised ignition substance, triethylborane (TEB), was required to initiate engine starting and afterburner operation (Merlin, 2009).
-
-The fuel-cooling arrangement demonstrates an important engineering principle: individual aircraft systems do not necessarily operate independently. Instead, the propulsion and thermal-management systems were integrated to improve overall performance. By using fuel as both an energy source and a heat sink, engineers reduced the need for separate cooling arrangements and made more effective use of the aircraft's available resources.
-
-2.4 Comparison with other high-speed aircraft
-
-The SR-71's achievements become more significant when compared with other aircraft designed to operate at exceptionally high speeds. For example, the Soviet MiG-25 Foxbat was developed as a high-speed interceptor and reconnaissance aircraft, achieving a maximum speed of approximately Mach 2.83. Although it demonstrated impressive performance, it did not match the SR-71's sustained Mach 3+ cruise capability (National Museum of the United States Air Force, n.d.).
-
-The rocket-powered North American X-15 provides another interesting comparison. NASA (n.d.) records that the X-15 achieved Mach 6.7, considerably exceeding the SR-71's maximum speed. However, the X-15 was a specialised research aircraft launched from a B-52 carrier aircraft. Its rocket engine provided powered flight for approximately 80–120 seconds before the aircraft glided back to its landing site. Therefore, its speed record cannot be directly compared with the SR-71's ability to sustain high-speed, air-breathing flight during operational reconnaissance missions.
-
-Similarly, NASA's experimental X-43A achieved Mach 9.6 in 2004 using a scramjet engine. However, the aircraft was unmanned, experimental and designed for short-duration research flights rather than sustained operational flight (NASA, n.d.). This distinction is important because maximum speed alone does not determine an aircraft's overall engineering achievement.
-
-Overall, these comparisons demonstrate that different aircraft were designed to overcome different engineering challenges. While the X-15 and X-43A achieved higher maximum speeds, the SR-71 successfully combined sustained high-speed flight, operational capability and advanced thermal management within a piloted, runway-launched reconnaissance aircraft.
-
-2.5 Overall engineering evaluation
-
-The SR-71's success resulted from the integration of several complementary engineering innovations rather than one individual technological breakthrough. Its J58 engines and variable-geometry inlets maintained efficient propulsion, its titanium structure accommodated extreme aerodynamic heating, and its JP-7 fuel contributed to thermal management. Each system addressed a different physical limitation, but their combined operation allowed the aircraft to achieve sustained Mach 3.2 flight.
-
-Consequently, the Blackbird remains an important example of how engineering design can overcome the limitations imposed by aerodynamics, thermodynamics and materials science. Its continued significance is not simply based on its speed record, but on the successful integration of technologies required to maintain that performance during real operational missions.
-  </p>
+      <section class="analysis-sub">
+        <h3>
+          <span class="analysis-num">2.5</span>Overall engineering evaluation
+        </h3>
+        <p>
+          The SR-71's success resulted from the integration of several complementary engineering
+          innovations rather than one individual technological breakthrough. Its J58 engines and
+          variable-geometry inlets maintained efficient propulsion, its titanium structure accommodated
+          extreme aerodynamic heating, and its JP-7 fuel contributed to thermal management. Each
+          system addressed a different physical limitation, but their combined operation allowed the
+          aircraft to achieve sustained Mach 3.2 flight.
+        </p>
+        <p>
+          Consequently, the Blackbird remains an important example of how engineering design can
+          overcome the limitations imposed by aerodynamics, thermodynamics and materials science. Its
+          continued significance is not simply based on its speed record, but on the successful
+          integration of technologies required to maintain that performance during real operational
+          missions.
+        </p>
+      </section>
+    </div>
+  </article>
 
   <h4>Table 1: Key Specifications and Characteristics of the SR-71 Blackbird</h4>
 
@@ -370,7 +563,7 @@ Consequently, the Blackbird remains an important example of how engineering desi
     </tr>
     <tr>
       <td>Engines</td>
-      <td>2 × Pratt & Whitney J58</td>
+      <td>2 × Pratt &amp; Whitney J58</td>
     </tr>
     <tr>
       <td>Operating altitude</td>
@@ -404,7 +597,7 @@ Brinker, K (2003), Incorporating Diversity in Active Learning with Support Vecto
 Proceedings of the Twentieth International Conference on Machine Learning (ICML-2003).
 
 Bruzzone, L, Chi, M and Marconcini, M (2006), A novel transductive SVM for semisupervised classication of remote-sensing images,
-IEEE Transactions on Geoscience and Remote Sensing, 44, (11), 3363
+IEEE Transactions on Geoscience and Remote Sensing, 44, (11), 3363.
 
 Bruzzone, Land Persello, C (2009), Active learning for classification of remote sensing images.
 In: Geoscience and Remote Sensing Symposium, 2009 IEEE International, IGARSS 2009, 3.
