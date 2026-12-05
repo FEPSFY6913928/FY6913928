@@ -252,6 +252,90 @@
       color: #1e3a8a;
       margin-right: 10px;
     }
+
+    .specs-section {
+      max-width: 760px;
+      margin: 40px auto;
+      font-family: "DM Sans", Arial, sans-serif;
+      color: #14171c;
+    }
+
+    .specs-section h2 {
+      margin: 0;
+      font-family: "Barlow Condensed", Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.15;
+      color: #14171c;
+    }
+
+    .specs-table-wrap {
+      margin-top: 24px;
+      background-color: #ffffff;
+      border: 1px solid #e7e5e4;
+      overflow-x: auto;
+    }
+
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .specs-table thead tr {
+      background-color: #f4f3f0;
+      border-bottom: 1px solid #e7e5e4;
+    }
+
+    .specs-table thead th {
+      padding: 14px 20px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: #57534e;
+    }
+
+    .specs-table thead th:first-child {
+      width: 40%;
+    }
+
+    .specs-table tbody tr {
+      border-top: 1px solid #e7e5e4;
+      transition: background-color 0.15s ease;
+    }
+
+    .specs-table tbody tr:first-child {
+      border-top: none;
+    }
+
+    .specs-table tbody tr:hover {
+      background-color: #fafaf9;
+    }
+
+    .specs-table tbody th {
+      padding: 14px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #44403c;
+      vertical-align: top;
+    }
+
+    .specs-table tbody td {
+      padding: 14px 20px;
+      font-family: "IBM Plex Mono", monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      color: #14171c;
+      vertical-align: top;
+    }
+
+    .specs-source {
+      margin: 12px 0 0;
+      font-size: 12px;
+      font-style: italic;
+      line-height: 1.6;
+      color: #57534e;
+    }
   </style>
 </head>
 
@@ -534,59 +618,67 @@
     </div>
   </article>
 
-  <h4>Table 1: Key Specifications and Characteristics of the SR-71 Blackbird</h4>
+  <article id="specifications" class="specs-section">
+    <h2>Table 1: Key Specifications and Characteristics of the SR-71 Blackbird</h2>
 
-  <table>
-    <tr>
-      <th>Specification</th>
-      <th>Details</th>
-    </tr>
-    <tr>
-      <td>Manufacturer</td>
-      <td>Lockheed Corporation</td>
-    </tr>
-    <tr>
-      <td>Aircraft type</td>
-      <td>Strategic reconnaissance aircraft</td>
-    </tr>
-    <tr>
-      <td>First flight</td>
-      <td>22 December 1964</td>
-    </tr>
-    <tr>
-      <td>Service entry</td>
-      <td>January 1966</td>
-    </tr>
-    <tr>
-      <td>Maximum recorded speed</td>
-      <td>2,193.167 mph (Mach 3.3)</td>
-    </tr>
-    <tr>
-      <td>Engines</td>
-      <td>2 × Pratt &amp; Whitney J58</td>
-    </tr>
-    <tr>
-      <td>Operating altitude</td>
-      <td>Above 85,000 feet</td>
-    </tr>
-    <tr>
-      <td>Construction material</td>
-      <td>Titanium alloys</td>
-    </tr>
-    <tr>
-      <td>Fuel</td>
-      <td>JP-7</td>
-    </tr>
-    <tr>
-      <td>Crew</td>
-      <td>2</td>
-    </tr>
-  </table>
+    <div class="specs-table-wrap">
+      <table class="specs-table">
+        <thead>
+          <tr>
+            <th scope="col">Specification</th>
+            <th scope="col">Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Manufacturer</th>
+            <td>Lockheed Corporation</td>
+          </tr>
+          <tr>
+            <th scope="row">Aircraft type</th>
+            <td>Strategic reconnaissance aircraft</td>
+          </tr>
+          <tr>
+            <th scope="row">First flight</th>
+            <td>22 December 1964</td>
+          </tr>
+          <tr>
+            <th scope="row">Service entry</th>
+            <td>January 1966</td>
+          </tr>
+          <tr>
+            <th scope="row">Maximum recorded speed</th>
+            <td>2,193.167 mph (Mach 3.3)</td>
+          </tr>
+          <tr>
+            <th scope="row">Engines</th>
+            <td>2 × Pratt &amp; Whitney J58</td>
+          </tr>
+          <tr>
+            <th scope="row">Operating altitude</th>
+            <td>Above 85,000 feet</td>
+          </tr>
+          <tr>
+            <th scope="row">Construction material</th>
+            <td>Titanium alloys</td>
+          </tr>
+          <tr>
+            <th scope="row">Fuel</th>
+            <td>JP-7</td>
+          </tr>
+          <tr>
+            <th scope="row">Crew</th>
+            <td>2</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-  <p>
-    <i>Source: National Museum of the United States Air Force (n.d.);
-    NASA (n.d.); Smithsonian National Air and Space Museum (n.d.).</i>
-  </p>
+    <p class="specs-source">
+      Source: National Museum of the United States Air Force (n.d.); NASA (n.d.); Smithsonian
+      National Air and Space Museum (n.d.).
+    </p>
+  </article>
 
   <h3 id="References">References</h3>
 
